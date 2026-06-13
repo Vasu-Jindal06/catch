@@ -5,6 +5,7 @@ import sys
 BASE_DIR = Path(__file__).resolve().parent.parent
 REPO_ROOT = BASE_DIR.parent
 CLONE_BASE_DIR = os.environ.get("SENTINEL_CLONE_DIR", str(REPO_ROOT / "temp_repos"))
+TRIVY_CACHE_DIR = os.environ.get("SENTINEL_TRIVY_CACHE_DIR", str(REPO_ROOT / "temp_repos" / ".trivy_cache"))
 CLONE_TIMEOUT = int(os.environ.get("SENTINEL_CLONE_TIMEOUT", "120"))
 MAX_REPO_SIZE_MB = int(os.environ.get("SENTINEL_MAX_REPO_SIZE_MB", "500"))
 N8N_WEBHOOK_URL = os.environ.get("N8N_WEBHOOK_URL", "")
