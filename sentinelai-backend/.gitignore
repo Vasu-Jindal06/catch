@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.env.*
+# temp repos and clones
+temp_repos/
+app/tmp_clones/
+# OS files
+Thumbs.db
+.DS_Store
